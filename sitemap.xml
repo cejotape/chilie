@@ -110,6 +110,12 @@
   </url>
   <!-- blog:start -->
   <url>
+    <loc>https://www.chilieia.com/blog/reglamento-ia-omnibus-2-diciembre</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.chilieia.com/blog/agentes-ia-decalogo-aepd</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>yearly</changefreq>
