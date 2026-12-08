@@ -47,6 +47,9 @@ services:
         destination: /pages/blog.html
       # ── blog:start (lo genera tools/build_blog.py)
       - type: rewrite
+        source: /blog/whatsapp-nombres-de-usuario-empresas
+        destination: /pages/blog/whatsapp-nombres-de-usuario-empresas.html
+      - type: rewrite
         source: /blog/reglamento-ia-omnibus-2-diciembre
         destination: /pages/blog/reglamento-ia-omnibus-2-diciembre.html
       - type: rewrite
