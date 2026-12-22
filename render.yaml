@@ -47,6 +47,9 @@ services:
         destination: /pages/blog.html
       # ── blog:start (lo genera tools/build_blog.py)
       - type: rewrite
+        source: /blog/prefijo-400-agente-de-voz
+        destination: /pages/blog/prefijo-400-agente-de-voz.html
+      - type: rewrite
         source: /blog/agente-ia-meta-whatsapp-business
         destination: /pages/blog/agente-ia-meta-whatsapp-business.html
       - type: rewrite
